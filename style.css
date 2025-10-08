@@ -1,0 +1,128 @@
+
+.table-responsive {
+  overflow-x: auto;
+}
+@media (max-width: 575.98px) {
+  #jobForm .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  #jobForm .col-md-4 + .col-md-4 {
+    margin-top: 1rem;
+  }
+  #submitBtn, #cancelEditBtn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+}
+@media (max-width: 575.98px) {
+  #dashboardSummary .card {
+    margin-bottom: 1rem;
+  }
+}
+@media (max-width: 575.98px) {
+  #submitBtn,
+  #cancelEditBtn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+  #cancelEditBtn {
+    margin-left: 0 !important;  }
+
+   #dashboardSummary .card {
+    margin-bottom: 1rem;
+  }
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+  border-color: #0d6efd;
+}
+
+.form-check.form-switch.ms-auto {
+  margin-left: auto;
+  padding-right: 1rem;
+}
+
+
+body.dark-mode {
+  background-color: #121212;
+  color: #eaeaea;
+}
+
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+body.dark-mode .nav-tabs .nav-link {
+  background-color: #1e1e1e;
+  color: #eaeaea;
+  border-color: #333;
+}
+
+body.dark-mode .nav-tabs .nav-link.active {
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark-mode .card,
+body.dark-mode .table,
+body.dark-mode .modal-content {
+  background-color: #1e1e1e;
+  color: #eaeaea;
+  border-color: #333;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #3a82f7;
+  border-color: #3a82f7;
+}
+
+body.dark-mode .btn-primary:hover {
+  background-color: #296de0;
+}
+
+body.dark-mode .form-check-label {
+  color: #eaeaea;
+}
+#profileDropdown {
+  font-weight: 500;
+}
+
+.dropdown-menu {
+  min-width: 160px;
+}
+
+.toast-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1050;
+}
+
+.toast-notification.show {
+  display: block;
+  opacity: 1;
+}
+
+body.dark-mode #profileDropdown {
+  color: #eaeaea;
+  border-color: #555;
+}
+
